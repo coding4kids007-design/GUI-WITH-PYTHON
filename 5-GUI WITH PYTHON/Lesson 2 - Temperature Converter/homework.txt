@@ -1,0 +1,68 @@
+Additional Practice
+
+Practice 1: Distance Converter (Miles to Km)
+
+Task: Create a simple app to convert Miles into Kilometers.
+
+Window Title: "Distance Converter".
+Layout (Grid):
+Row 0: Label "Enter Miles:".
+Row 0: Entry box.
+Row 1: A "Convert" Button.
+Row 2: A Label to show the result.
+Logic: When the button is clicked, take the value from the entry, multiply it by 1.6, and update the result label.
+Practice 2: Currency Converter (USD to INR)
+
+Task: Create a converter that uses the Text Widget for output (similar to the Weight Converter classwork).
+
+Window Title: "Currency Converter".
+Create an Entry box for US Dollars ($).
+Create a "Convert" Button.
+Create a Text Widget (height=1, width=20) to display the result.
+Logic:
+Conversion Rate: 1 USD = 83 INR (Indian Rupees).
+When clicked, calculate the rupees.
+Important: Remember to clear the text box first using .delete("1.0", END) before inserting the new value.
+
+
+Practice 3: The "Big Text" Name Printer
+
+Task: Practice using fonts and grid positioning.
+
+Window Title: "Name Styler".
+Add a Label "Enter your Name:" and an Entry box.
+Add a Button "Show Name".
+Add an empty Label at the bottom for the result.
+Functionality: When the button is clicked, display the name in the result label, but set the font to Times New Roman, Size 25, Bold.
+
+
+Practice 4: Area of a Rectangle (Two Inputs)
+
+Task: Create a calculator that takes two separate inputs.
+
+Window Title: "Area Calculator".
+Layout:
+Row 0: Label "Length" and Entry Box 1.
+Row 1: Label "Width" and Entry Box 2.
+Row 2: Button "Calculate Area".
+Row 3: Result Label.
+Logic: Get values from both entry boxes, multiply them (Length * Width), and show the result.
+
+
+ 
+
+Practice 5: The Shopping Discount Calculator (Challenge)
+
+Task: Create an app that calculates the final price after a discount.
+
+Window Title: "Discount App".
+Inputs:
+Entry 1: Original Price.
+Entry 2: Discount Percentage (e.g., 20).
+Outputs: Create two Text Widgets at the bottom.
+Text Box 1: Shows "Amount Saved".
+Text Box 2: Shows "Final Price".
+Logic:
+Saved = Price * (Discount / 100)
+Final = Price - Saved
+Display both values in their respective text boxes (don't forget to delete old text first!).

@@ -1,0 +1,63 @@
+Additional Practice
+
+Practice 1: The "Speed Up" Challenge
+
+Task: Make the game harder as it progresses! Every time a paddle hits the ball, increase the ball's speed slightly.
+
+Window Title: "Speed Pong".
+Logic:
+In your Ball class, create a variable self.speed_multiplier = 1.0.
+Every time the ball hits a paddle (collision detection returns True):
+Increase speed: self.speed_multiplier += 0.1.
+Multiply self.deltax and self.deltay by this new speed.
+Reset: When a point is scored (ball goes out), reset the speed back to normal so the next round starts fair.
+Practice 2: Visual Scoreboard (Color Changes)
+
+Task: Change the color of the score text based on who is winning.
+
+Window Title: "Colorful Score".
+Logic:
+In the main game loop, check the scores (leftPaddleScore vs rightPaddleScore).
+Condition:
+If Left > Right: Set Left Score text color to Green, Right to Red.
+If Right > Left: Set Right Score text color to Green, Left to Red.
+If Tied: Set both to Blue (or White).
+Use canvas.itemconfigure(scoring_text, fill=color).
+Practice 3: The "Golden Ball" (Random Event)
+
+Task: Occasionally, turn the ball "Gold". If a player scores with a Gold ball, they get 5 points instead of 1.
+
+Window Title: "Golden Goal".
+Logic:
+Create a random chance (e.g., random.randint(1, 10) == 1) every time the ball resets.
+If lucky number hits:
+Change ball color to "gold".
+Set a flag is_gold = True.
+When scoring:
+If is_gold is True, add 5 points.
+Reset ball color to "white" and is_gold to False.
+
+
+Practice 4: Paddle Shrink (Handicap Mode)
+
+Task: If a player is winning by a lot (e.g., 3 points ahead), shrink their paddle to make it harder for them.
+
+Window Title: "Fair Play Pong".
+Logic:
+Check score difference.
+If LeftScore - RightScore >= 3:
+Delete the old Left Paddle.
+Redraw it with a smaller height (e.g., 60 instead of 80).
+If the score gap closes, restore the paddle size.
+Hint: You might need a method resize_paddle(self, new_height) in your Paddle class.
+Practice 5: Sound Effects (Beep)
+
+Task: Add a simple beep sound whenever the ball hits a paddle or wall.
+
+Window Title: "Noisy Pong".
+Library: Use the built-in winsound library (Windows) or os (Mac/Linux).
+Logic:
+Import winsound.
+Inside the collision detection (hits wall or paddle):
+Run winsound.Beep(frequency, duration).
+Example: winsound.Beep(500, 50) for a short ping.

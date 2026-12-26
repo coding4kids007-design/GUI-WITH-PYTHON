@@ -1,0 +1,60 @@
+Homework: 
+
+Create a class of your choice with properties and functions. Create instances of the class.
+
+Additional Practice:
+
+Practice 1: The Cat Class
+
+Task: Create a class similar to the "Dog" class from your lesson.
+
+Define a class named Cat.
+Add two attributes (variables) inside the class:
+species = "mammal"
+sound = "Meow"
+Add a method (function) named speak(self) that prints: "I am a [species] and I say [sound]".
+Driver Code: Create an object (instance) of the class named kitty and call the speak() function.
+Practice 2: The Superhero Blueprint
+
+Task: Create a class representing a Superhero.
+
+Define a class named Superhero.
+Add an attribute power = "Flying".
+Add a method named use_power(self) that prints "The hero is using their power: Flying".
+Driver Code:
+Create an instance named hero1.
+Print the power attribute directly.
+Call the use_power() method.
+Practice 3: The Simple Calculator
+
+Task: Create a class that performs math operations.
+
+Define a class named MathBot.
+Add a method named double(self, number). This method should take a number as input and print the result of that number multiplied by 2.
+Driver Code:
+Create an instance named bot.
+Use the bot to double the number 10 and 50.
+Practice 4: The Student (Using __init__ - Challenge)
+
+Task: Create a class that can hold specific data for different students. Note: This uses the __init__ function, which runs automatically when you create an object.
+
+Define a class named Student.
+Create an __init__(self, name, grade) method. inside it, set self.name = name and self.grade = grade.
+Create a method introduce(self) that prints: "Hi, I am [name] and I am in grade [grade]".
+Driver Code:
+Create student1 with name "Alice" and grade 5.
+Create student2 with name "Bob" and grade 6.
+Call introduce() for both.
+Practice 5: The Bank Account (State Change - Challenge)
+
+Task: Create a class that simulates a bank account where the balance changes.
+
+Define a class named Account.
+Add an attribute balance = 100 (Every account starts with $100).
+Add a method deposit(self, amount):
+Increase self.balance by the amount.
+Print "Deposited $[amount]. New Balance: $[balance]".
+Add a method withdraw(self, amount):
+Decrease self.balance by the amount.
+Print "Withdrew $[amount]. New Balance: $[balance]".
+Driver Code: Create an account, deposit $50, and then withdraw $20.

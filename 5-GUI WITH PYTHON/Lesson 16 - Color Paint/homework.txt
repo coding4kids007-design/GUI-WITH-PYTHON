@@ -1,0 +1,68 @@
+Additional Practice
+
+Practice 1: The "Clear Canvas" Button
+
+Task: The current app lets you draw, but you can't start over without restarting the app. Add a "Clear All" button.
+
+Window Title: "Paint App v2".
+UI Elements:
+Add a Button labeled "Clear Screen" next to the Eraser.
+Logic:
+Create a method clear_screen(self).
+Use the canvas method self.c.delete('all').
+This instantly removes everything drawn on the canvas.
+
+
+Practice 2: The Blackboard (Night Mode)
+
+Task: Change the default look of the app to resemble a Blackboard.
+
+Window Title: "Digital Blackboard".
+UI Modifications:
+Set the Canvas Background to 'black' or 'darkgreen'.
+Set the Default Pen Color to 'white'.
+Logic:
+In the __init__ method, change bg='white' to bg='black'.
+In the setup method, set self.color = 'white'.
+
+
+Practice 3: Quick Color Palette (Average Challenge)
+
+Task: Instead of always opening the color chooser, add "Quick Buttons" for common colors.
+
+Window Title: "Quick Paint".
+UI Elements:
+Add 4 small Buttons with background colors: Red, Blue, Green, Yellow.
+Logic:
+You don't need askcolor for these.
+Create a function set_red(self) which sets self.color = 'red'.
+Bind the Red button to this function. Repeat for others.
+Tip: This is much faster for the user than using the full color wheel!
+
+
+Practice 4: The Spray Can Tool (Challenging)
+
+Task: Create a tool that paints scattered dots instead of a solid line, acting like a spray can.
+
+Window Title: "Graffiti Artist".
+UI Elements:
+Add a Button: "Spray Can".
+Logic:
+Create a flag self.spray_mode = True/False.
+In your paint function (which triggers on mouse motion):
+If spray_mode is True: Don't draw a line. Instead, use a loop to draw 5-10 tiny lines/dots at random positions near the mouse (event.x, event.y).
+Use random.randint(-10, 10) to scatter them.
+
+
+Practice 5: Save Your Art (Challenging)
+
+Task: Save the drawing as an image file.
+
+Window Title: "Art Studio".
+UI Elements:
+Add a Button: "Save Image".
+Logic:
+Tkinter Canvas has a built-in method .postscript().
+Create a function save_drawing(self).
+Use self.c.postscript(file="my_art.eps").
+Note: This saves as an .eps file (Encapsulated PostScript). Most image viewers can open this, or it can be converted to PNG later.

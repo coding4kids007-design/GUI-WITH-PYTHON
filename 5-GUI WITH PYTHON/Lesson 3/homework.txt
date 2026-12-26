@@ -1,0 +1,92 @@
+Additional Practice:
+
+Practice 1: The "Hobby" List
+
+Task: Create a simple Listbox to display a list of hobbies.
+
+Create a window titled "My Hobbies".
+
+Add a Label at the top that says "Things I like to do".
+
+Create a Listbox and insert 5 hobbies (e.g., Reading, Gaming, Coding, Swimming, Drawing).
+
+Styling: Change the background color of the Listbox to "lightyellow" and the text color to "blue".
+
+
+
+Practice 2: The Long Number List (Scrollbar Practice)
+
+Task: Create a list that is too long to fit in the window, requiring a scrollbar.
+
+Create a window titled "Number Generator".
+
+Create a Scrollbar widget.
+
+Create a Listbox and attach the scrollbar to it (using yscrollcommand).
+
+Use a Python loop (for loop) to insert numbers from 1 to 100 into the Listbox.
+
+Pack the Listbox and Scrollbar so the scrollbar appears on the right side.
+
+
+
+
+
+
+Practice 3: Frame Layouts
+
+Task: Practice organizing buttons using Frames.
+
+Create a window titled "Control Panel".
+
+Create a Top Frame and pack it into the window.
+
+Create a Bottom Frame and pack it into the window (use side=BOTTOM).
+
+Inside the Top Frame, place two buttons: "Start" and "Stop" (side by side).
+
+Inside the Bottom Frame, place two buttons: "Settings" and "Exit" (side by side).
+
+Hint: Use fg="red" for the Stop/Exit buttons to make them look distinct.
+
+
+
+
+
+
+Practice 4: The Music Playlist (Challenging)
+
+Task: Combine Frames and Listboxes to create a music player layout.
+
+Title the window "Music Player".
+
+Create a Frame for the song list.
+
+Inside this frame, add a Label "Now Playing" and a Listbox containing 5 song titles.
+
+Create a second Frame (Bottom Frame) for controls.
+
+Inside the bottom frame, add three Buttons: "Play", "Pause", and "Next".
+
+Use .pack(pady=10) to add some space between the frames.
+
+
+
+Practice 5: The Shopping Cart (Challenging)
+
+Task: Create a full interface combining all three concepts: Frames, Listboxes, and Scrollbars.
+
+Title the window "Shopping Cart".
+
+Header Frame: Create a frame at the top with a Label "Your Items".
+
+Content Frame: Create a middle frame. Inside it, put a Listbox and a Scrollbar.
+
+Insert 20 different grocery items (e.g., Item 1, Item 2...) into the listbox.
+
+Connect the scrollbar so it scrolls the listbox.
+
+Action Frame: Create a bottom frame with a distinct background color (e.g., "gray").
+
+Add a large Button "Checkout" inside this frame.
+

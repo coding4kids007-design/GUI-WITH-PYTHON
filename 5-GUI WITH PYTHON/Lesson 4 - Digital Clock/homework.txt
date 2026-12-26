@@ -1,0 +1,54 @@
+Additional Practice
+
+Practice 1: The "Day" Display
+
+Task: Create an app that only shows the current Day of the Week (e.g., "Monday").
+
+Window Title: "Today Is...".
+UI Elements:
+A Label that says "Today is:".
+A large Label to show the day.
+Logic:
+Use strftime('%A') to get the full name of the day.
+Display it in a large font (e.g., size 40).
+Use .after() to ensure it stays updated.
+Practice 2: The 24-Hour Clock (Military Time)
+
+Task: Create a clock that runs in 24-hour format (no AM/PM).
+
+Window Title: "24-Hour Clock".
+Logic:
+Use strftime('%H:%M:%S') (Note: %H gives 24-hour format, %I gives 12-hour).
+Make the clock update every second using .after(1000, function_name).
+Styling: Set the background to black and the text to neon green (mimicking an old digital watch).
+Practice 3: The "Date" Keeper
+
+Task: Create an app that shows the full date in a readable format.
+
+Window Title: "Calendar Widget".
+Logic:
+Use strftime('%B %d, %Y') to get a format like "December 25, 2024".
+%B = Full Month Name, %d = Day number, %Y = 4-digit Year.
+Update it every 1000ms (just in case the date changes at midnight!).
+Practice 4: Flashing Text Alert (Animation Logic)
+
+Task: Create a text label that flashes (appears and disappears).
+
+Window Title: "Warning Alert".
+UI Elements:
+A Label saying "WARNING!" in red text.
+Logic:
+Create a function that toggles the text color between "red" and "white" (or the background color).
+Use .after(500, function_name) to make it flash faster (every half second).
+Practice 5: The "Colorful" Clock (Challenge)
+
+Task: Extend the classwork to change the text color randomly every second.
+
+Window Title: "Party Clock".
+Logic:
+Create a list of colors: ['red', 'blue', 'green', 'purple', 'orange', 'pink'].
+Inside your time function:
+Get the current time.
+Pick a random color from the list using random.choice().
+Update the label's text AND fg (foreground color).
+Remember to call .after(1000, ...) to keep it running.

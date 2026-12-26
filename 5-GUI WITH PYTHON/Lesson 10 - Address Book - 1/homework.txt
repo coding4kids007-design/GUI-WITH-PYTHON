@@ -1,0 +1,86 @@
+Additional Practice
+
+Practice 1 : Designing the Interface (Smart Inventory System)
+
+Goal: Create the GUI (Graphical User Interface) and the layout. No buttons need to work yet.
+
+Window Title: "Smart Inventory System".
+Layout (Grid System):
+Header: A large label at the top "Store Management System" (Row 0).
+Input Fields (Left Side): Create Labels and Entry boxes for:
+Product Name (Key)
+Product ID
+Price ($)
+Stock Quantity
+Display Area (Right Side): Create a Listbox to show added items.
+Buttons (Bottom): Create 4 buttons at the bottom:
+"Add Item"
+"Delete Selected"
+"Update/Edit"
+"Clear Fields"
+Challenge: Use grid(row=?, column=?, padx=?, pady=?) to make it look neat and organized, exactly like a professional form.
+
+
+
+Practice 2:  The Bookshelf Layout (The Library Management System)
+
+Task: Create the visual interface.
+
+Window Title: "City Library System".
+Left Side (Inputs):
+Labels & Entry Boxes for: Book Title, Author, ISBN Code, Shelf Number.
+Right Side (Display):
+A Listbox to display the library catalog.
+Bottom (Buttons):
+"Add New Book", "Issue Book", "Return Book".
+
+
+ 
+
+Practice 3 : The Ledger Layout (The Personal Expense Tracker)
+
+Task: Create the interface.
+
+Window Title: "Pocket Accountant".
+Top Section:
+Entry Box: Expense Name (e.g., "Burger").
+Entry Box: Cost (e.g., "50").
+Radiobuttons: Category (Food, Travel, Bills, Fun).
+Middle Section:
+A Listbox to show history.
+Bottom Section:
+A large Label showing "Total Spent: $0".
+Buttons: "Add Expense", "Remove Expense"
+
+
+
+
+Practice 4 :  The Classroom Layout (The Student Report Card Generator)
+
+Task: Create the grading interface.
+
+Window Title: "Grade Master 3000".
+Inputs:
+Name, Roll Number.
+3 Entries for Marks: Math, Science, English.
+Output:
+A Listbox to show student names.
+Buttons:
+"Calculate Grade", "Save Student”
+
+
+ 
+
+Practice 5 : The Front Desk Layout (The Hotel Reservation System)
+
+Task: Create the booking form.
+
+Window Title: "Grand Hotel Booking".
+Inputs:
+Guest Name, Phone Number.
+Spinbox: Number of Days (1 to 30).
+Radiobuttons: Room Type ("Standard - $100", "Deluxe - $200", "Suite - $500").
+Display:
+Listbox showing "Room # - Guest Name".
+Buttons:
+"Check In", "Check Out"

@@ -1,0 +1,72 @@
+Additional Practice
+
+Practice 1: The "Echo" Box
+
+Task: Create a simple app that listens to you and repeats what you said in a Message Box.
+
+Window Title: "Echo Chamber".
+UI Elements:
+A Button: "Speak Now".
+Logic:
+When the button is clicked, activate the Microphone source.
+Listen for audio.
+Convert audio to text using recognize_google().
+Display the result in a messagebox.showinfo.
+Error Handling: Use try/except to handle cases where audio isn't clear (sr.UnknownValueError).
+Practice 2: The Magic Color Changer (Visual Control)
+
+Task: Change the background color of the window using your voice!
+
+Window Title: "Voice Colors".
+UI Elements:
+Label: "Say a color name (Red, Blue, Green...)".
+Button: "Listen".
+Logic:
+Listen to the user's voice.
+Get the text (e.g., "Red").
+Update the window background using root.config(bg=text).
+Hint: Wrap the config change in a try/except block just in case the computer hears a word that isn't a valid color!
+Practice 3: The Secret Password (Logic)
+
+Task: A security system that only unlocks if you say the magic word.
+
+Window Title: "Voice Vault".
+UI Elements:
+Label: "Status: LOCKED" (Red text).
+Button: "Speak Password".
+Logic:
+The secret password is "Open" (or "Sesame").
+Convert speech to text.
+If text.lower() == "open":
+Change Label to "Status: UNLOCKED" (Green text).
+Show a Message Box "Access Granted".
+Else:
+Show Message Box "Access Denied".
+Practice 4: The Voice Counter (Math Logic)
+
+Task: Increment or decrement a number using voice commands.
+
+Window Title: "Voice Counter".
+UI Elements:
+A large Label showing "0".
+Button: "Give Command".
+Logic:
+Global variable count = 0.
+Listen to voice.
+If the user says "Up" or "Add": Increase count by 1.
+If the user says "Down" or "Minus": Decrease count by 1.
+Update the label with the new number.
+Practice 5: The "Search Engine" Launcher (Challenging)
+
+Task: Speak a query, and open it in a web browser automatically.
+
+Window Title: "Voice Search".
+Imports: You will need import webbrowser.
+UI Elements:
+Label: "What do you want to search?".
+Button: "Search Google".
+Logic:
+Listen to the voice (e.g., user says "Python Tutorials").
+Convert to text.
+Use webbrowser.open(f"https://www.google.com/search?q={text}").
+This allows you to search the web hands-free!

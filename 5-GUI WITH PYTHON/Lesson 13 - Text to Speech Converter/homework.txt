@@ -1,0 +1,65 @@
+Additional Practice
+
+Practice 1: The "Good Morning" App
+
+Task: Create a simple app with a single button.
+
+Window Title: "Greeter".
+UI Elements:
+A Label: "Click the button to hear a greeting".
+A Button: "Say Good Morning".
+Logic:
+Hardcode the text "Good Morning, have a nice day!" inside the code.
+When the button is clicked, convert this text to audio (lang='en') and play it.
+Note: You don't need an Entry box for this one.
+Practice 2: Slow Motion Speaker
+
+Task: Experiment with the speed settings of the gTTS engine.
+
+Window Title: "Slow Mo Voice".
+UI Elements:
+An Entry box to type text.
+A Button labeled "Speak Slowly".
+Logic:
+Get the text from the entry box.
+Create the gTTS object, but set the parameter slow=True.
+Save and play the audio.
+Practice 3: The French Teacher (Language Options)
+
+Task: Create a tool to pronounce words in a different language.
+
+Window Title: "French Pronouncer".
+UI Elements:
+Label: "Enter text in French:".
+Entry Box.
+Button: "Speak in French".
+Logic:
+Get the text.
+In the gTTS function, set lang='fr' (instead of 'en').
+Play the audio to hear the French accent/pronunciation.
+Practice 4: The Mini Soundboard (Average Challenge)
+
+Task: Create a grid of buttons that play specific phrases instantly.
+
+Window Title: "Soundboard".
+UI Elements: Create 4 Buttons arranged in a 2x2 grid.
+Button 1: "YES"
+Button 2: "NO"
+Button 3: "HELLO"
+Button 4: "BYE"
+Logic:
+You don't need an Entry box.
+When "YES" is clicked, immediately convert and play the word "Yes".
+Do the same for the other buttons with their respective words.
+Practice 5: The Story Reader (Challenging)
+
+Task: Use a Text Widget (Multi-line) instead of an Entry box to read a whole paragraph.
+
+Window Title: "Audiobook Maker".
+UI Elements:
+A large Text widget
+A Button: "Read Story".
+Logic:
+The Entry widget only handles one line. For a story, we use Text.
+To get the content from a Text widget, use: my_text_widget.get("1.0", END).
+Pass this long string to gTTS and play the audio.

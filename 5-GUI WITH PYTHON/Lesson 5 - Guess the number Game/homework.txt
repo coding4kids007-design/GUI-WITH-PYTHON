@@ -1,0 +1,66 @@
+Additional Practice
+
+Practice 1: Guess the Product (Math Game)
+
+Task: Create a game where the user has to guess the multiplication result of two random numbers.
+
+Window Title: "Math Whiz".
+Logic:
+Generate two random numbers between 1 and 10 (e.g., 5 and 6).
+Show an Info Box at the start: "Guess the product of [num1] and [num2]!".
+User enters their answer in an Entry box.
+Feedback:
+If correct: Show Info "Correct! You are a Math Whiz!".
+If wrong: Show Error "Wrong! The answer was [result]".
+Practice 2: "Quit on Win" Feature
+
+Task: Modify the "Guess the Number" game so the window closes automatically when the player wins.
+
+Window Title: "One Shot Game".
+Logic:
+Use the standard Guess the Number logic (Random 1-20).
+If the user guesses correctly:
+Show a Message Box: "You won! The game will now close."
+When they click OK on the message box, run root.destroy() to close the app.
+ 
+
+Practice 3: The "Limited Tries" Game (Challenge)
+
+Task: Give the user only 3 chances to guess the number.
+
+Window Title: "3 Strikes Game".
+Logic:
+Create a variable attempts = 3.
+Every time the user clicks "Guess":
+Decrease attempts by 1.
+If the guess is wrong, show "Wrong! [attempts] tries left.".
+If attempts reaches 0, show "Game Over! You ran out of tries" and disable the button (or close the app).
+Practice 4: Even or Odd Guesser
+
+Task: A simple game where the computer picks a number, and you guess if it's Even or Odd.
+
+Window Title: "Even or Odd".
+UI:
+Label: "I have picked a number. Is it Even or Odd?".
+Two Buttons: "Even" and "Odd".
+Logic:
+Computer picks num = random.randint(1, 100).
+If user clicks "Even" and num % 2 == 0, they win.
+If user clicks "Odd" and num % 2 != 0, they win.
+Show the result using a message box.
+ 
+
+Practice 5 : The Lucky Slot Machine (Challenge) Task: Create a simple slot machine game where the user spins for a Jackpot.
+
+Window Title: "Lucky Slots".
+UI Elements:
+Create 3 Labels side-by-side (Row 0, Columns 0, 1, 2). Make the font large (e.g., size 30).
+Set their initial text to "0".
+Create a "SPIN" Button at the bottom.
+Logic:
+When "SPIN" is clicked, generate three random numbers between 0 and 9.
+Update the 3 labels with these numbers.
+Winning Conditions (The Challenge):
+Jackpot: If all three numbers are the same (e.g., 7-7-7), show a showinfo box: "JACKPOT! You win $1000!".
+Mini Prize: If any two numbers match (e.g., 7-7-2 or 5-9-5), show a showinfo box: "Mini Prize! You win $10!".
+Loss: If no numbers match, show a showwarning box: "Bad Luck! Try Again.".

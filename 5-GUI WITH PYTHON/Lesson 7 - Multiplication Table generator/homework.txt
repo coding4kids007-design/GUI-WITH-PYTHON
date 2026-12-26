@@ -1,0 +1,84 @@
+Additional Practice
+
+Practice 1: Course Enrollment Form
+
+Task: Create a simple registration form for a coding school.
+
+Window Title: "Student Registration".
+UI Elements:
+Label: "Select Your Course".
+Combobox: Options: "Python", "Game Development", "Web Design".
+Label: "Select Batch Timing".
+Radiobuttons: Options: "Morning Batch", "Evening Batch".
+Button: "Enroll Now".
+Logic:
+When the user clicks the button, get the values from the Combobox and the selected Radiobutton.
+Update a result label to say: "Registered for [Course Name] in the [Batch Name]".
+
+
+ 
+
+Practice 2: Background Color Switcher (Basic)
+
+Task: Use Radiobuttons to change the application's theme instantly.
+
+Window Title: "Theme Changer".
+UI Elements:
+Label: "Choose a Background Color".
+Radiobuttons: Create 3 options: "Red", "Green", "Blue".
+Logic:
+Link all Radiobuttons to a single StringVar.
+When a user clicks a button, the window's background color (root.config(bg=...)) should change immediately or upon clicking a "Apply" button.
+
+
+Practice 3: The T-Shirt Stock Checker (Moderate Challenge)
+
+Task: Check availability based on two different inputs (Combobox + Radiobutton).
+
+Window Title: "Stock Checker".
+UI Elements:
+Combobox: Select Color (Red, Black, White).
+Radiobuttons: Select Gender (Men, Women).
+Button: "Check Stock".
+Logic:
+If the user selects "Men" AND "Red", output: "Out of Stock".
+For any other combination, output: "Available".
+Hint: You need to get values from both the Combobox and the Radiobutton variable.
+
+
+Practice 4: Travel Booking Calculator (Challenging)
+
+Task: Calculate ticket price based on Destination and Class.
+
+Window Title: "Flight Booker".
+UI Elements:
+Combobox: Destination.
+"Paris" ($500)
+"New York" ($700)
+"Tokyo" ($900)
+Radiobuttons: Class.
+"Economy" (No extra cost).
+"Business" (Adds $200).
+"First Class" (Adds $500).
+Button: "Calculate Price".
+Logic:
+Get the base price from the Destination.
+Add the extra cost from the Class.
+Display the total: "Total Ticket Price: $[Amount]".
+
+
+Practice 5: The "Build a Drink" Machine (Challenging)
+
+Task: Use multiple groups of Radiobuttons (Logic & Layout Challenge).
+
+Window Title: "Coffee Machine".
+UI Elements:
+Combobox: Drink Type (Espresso, Latte, Cappuccino).
+Radio Group 1: Sugar Level (None, Low, High).
+Radio Group 2: Milk Type (Dairy, Soy, Almond).
+Button: "Brew".
+Layout:
+Place "Sugar Level" options in Row 1.
+Place "Milk Type" options in Row 2 (Make sure they don't interfere with Sugar buttons! They need their own separate StringVar).
+Logic:
+Display a summary: "Brewing a [Milk] [Drink] with [Sugar] sugar."

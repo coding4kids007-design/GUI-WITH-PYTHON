@@ -1,0 +1,75 @@
+Additional Practice
+
+Practice 1: The "Coin Toss" Simulator
+
+Task: Create a simple Heads or Tails game.
+
+Window Title: "Coin Toss".
+UI Elements:
+A Label showing "Heads or Tails?".
+A Button labeled "Flip Coin".
+A Label to show the result (e.g., "It's Heads!").
+Logic:
+Create a list options = ["Heads", "Tails"].
+When the button is clicked, use random.choice(options) to pick a winner.
+Update the label with the result.
+
+
+Practice 2: Random Color Generator
+
+Task: Create an app that changes the window's background color randomly.
+
+Window Title: "Color Magic".
+UI Elements:
+A Button labeled "Change Color".
+Logic:
+Create a list of colors: ['red', 'blue', 'green', 'yellow', 'purple', 'orange'].
+When the button is clicked, pick a random color from the list.
+Use root.configure(bg=random_color) to change the background.
+ 
+
+
+
+Practice 3: Dice Roller (1 to 6)
+
+Task: Simulate rolling a six-sided die.
+
+Window Title: "Dice Roller".
+UI Elements:
+A large Label to display the number (start with "0" or "-").
+A Button labeled "Roll Dice".
+Logic:
+Use random.randint(1, 6) to generate a number.
+Display the number on the Label.
+Bonus: If the number is 6, change the text color to red!
+
+
+Practice 4: Number Guessing Game (Simple)
+
+Task: A simplified version where the user guesses if the next number will be High or Low.
+
+Window Title: "High or Low".
+UI Elements:
+Label: "Computer picked a number (1-10)".
+Two Buttons: "Low (1-5)" and "High (6-10)".
+Result Label.
+Logic:
+Computer picks num = random.randint(1, 10).
+If user clicks "Low" and number is <= 5, they win.
+If user clicks "High" and number is > 5, they win.
+Show "Correct! Number was [num]" or "Wrong! Number was [num]".
+
+
+Practice 5: Rock Paper Scissors - Score Keeper (Challenge)
+
+Task: Extend the classwork code to include a "Reset Game" feature.
+
+Window Title: "RPS Deluxe".
+Setup: Re-create the basic Rock Paper Scissors logic (or use the one from class).
+Add a "Reset" Button:
+Place it at the bottom of the window.
+Functionality: When clicked, it should:
+Set Player Score to 0.
+Set Computer Score to 0.
+Update the score labels to show "0".
+Reset the status label to "Start Game".

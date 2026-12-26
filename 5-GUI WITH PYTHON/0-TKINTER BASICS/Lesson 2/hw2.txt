@@ -1,0 +1,54 @@
+Practice 1: The "Notepad" Menu
+
+Task: Create a window titled "My Notepad" that mimics a text editor's top menu.
+
+Create a Menu Bar and attach it to the window.
+Add a "File" menu with commands: "New", "Save", and "Exit" (Make "Exit" close the window).
+Add an "Edit" menu with commands: "Cut", "Copy", and "Paste".
+Add a separator line in the File menu between "Save" and "Exit".
+Practice 2: Movie Ticket Counter
+
+Task: Create a simple booking interface using a Spinbox.
+
+Title the window "Cinema Booking".
+Add a Label that says: "How many tickets would you like?".
+Add a Spinbox below the label that allows choosing a number between 1 and 10.
+Add a Button at the bottom that says "Book Now".
+
+
+Practice 3: The Loading Screen
+
+Task: Create a simulation of a software update.
+
+Title the window "System Updater".
+Add a Label: "Downloading Updates...".
+Add a Progress Bar (Horizontal, length=300).
+Add a Button labeled "Start Download".
+Functionality: When the button is clicked, the progress bar should fill up (you can use time.sleep and update_idletasks as shown in class).
+
+
+Practice 4: The Smart Microwave (Challenging)
+
+Task: Combine a Spinbox and a Progress Bar to create a microwave timer interface.
+
+Title the window "Smart Microwave".
+Add a Label: "Set Time (Minutes):".
+Add a Spinbox to select minutes (from 0 to 60).
+Add a Progress Bar below it to represent the cooking time.
+Add a "Start" button. When clicked, the progress bar should load from 0 to 100 to simulate cooking.
+
+
+Practice 5: The Bakery Order Form (Challenging)
+
+Task: Create a mini-shop interface similar to the Food Delivery Classwork, using multiple widgets.
+
+Title the window "Morning Bakery".
+Create a Menu with an "Options" tab containing "Reset" and "Exit".
+Create a layout for ordering breakfast items:
+Row 1: Label "Donuts ($2)" and a Spinbox (0-12).
+Row 2: Label "Muffins ($3)" and a Spinbox (0-12).
+Row 3: Label "Coffee ($4)" and a Spinbox (0-5).
+Add a "Place Order" button at the bottom.
+Hint: Use .pack(pady=10) or .place() to give everything enough space.
+ 
+

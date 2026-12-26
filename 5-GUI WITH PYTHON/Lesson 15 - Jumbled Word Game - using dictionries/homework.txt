@@ -1,0 +1,100 @@
+Additional Practice
+
+Practice 1: The Basic Word Scramble
+
+Task: Create a simple game that shows a jumbled word and asks for the correct spelling.
+
+Window Title: "Word Scramble".
+Data: Create a dictionary:
+Python
+words = {
+
+    "elppa": "apple",
+
+    "nanaab": "banana",
+
+    "ogman": "mango",
+
+    "ybrrehc": "cherry"
+
+}
+
+UI Elements:
+Label: Shows the Jumbled Word (Key).
+Entry: User types the answer.
+Button: "Check".
+Logic:
+Pick a random key from the dictionary.
+If User Input == Value (The correct word), show "Correct!".
+Else, show "Wrong!".
+Practice 2: The Riddle Master (Content Swap)
+
+Task: Use the exact same logic as the Jumbled Word game, but switch the content to Riddles.
+
+Window Title: "Riddle Quiz".
+Data:
+Python
+riddles = {
+
+    "What has keys but no locks?": "piano",
+
+    "What has a neck but no head?": "bottle",
+
+    "What gets wetter as it dries?": "towel"
+
+}
+
+UI Elements:
+Label: Shows the Riddle (Key).
+Entry: User types the answer.
+Button: "Submit Answer".
+Logic:
+Display the riddle. Check if the user typed the correct answer (Value).
+Practice 3: Score & Lives Keeper
+
+Task: Add a competitive element by tracking Score and Lives.
+
+Window Title: "Survival Game".
+UI Elements:
+Label: "Score: 0".
+Label: "Lives: 3".
+Logic:
+Create global variables score = 0 and lives = 3.
+If Correct: Increase score by 10. Update Label.
+If Wrong: Decrease lives by 1. Update Label.
+Game Over: If lives reaches 0, disable the button and show "Game Over".
+
+
+Practice 4: The "Hint" Button (String Logic)
+
+Task: Add a button that reveals the first letter of the answer if the user is stuck.
+
+Window Title: "Helper App".
+UI Elements:
+Standard Game UI (Label, Entry, Check Button).
+New Button: "Get Hint".
+Logic:
+When "Get Hint" is clicked:
+Get the correct answer string (e.g., "elephant").
+Get the first letter (answer[0]).
+Show a Message Box: "Hint: Starts with 'e'".
+Challenge: Deduct 5 points from the score if they use a hint!
+Practice 5: The File Loader (Advanced)
+
+Task: Instead of hardcoding words in the code, read them from a text file (as shown in your class activity).
+
+Window Title: "File Reader Game".
+Preparation: Create a text file questions.txt with this format:
+Plaintext
+elppa:apple
+
+nhoj:john
+
+etupmoc:computer
+
+Logic:
+Use open("questions.txt", "r").
+Loop through the lines.
+Split each line by the colon :.
+Store them in your dictionary data[key] = value.
+Run the game using this loaded data.

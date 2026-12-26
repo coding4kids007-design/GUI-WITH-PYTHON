@@ -1,0 +1,71 @@
+Additional Practice
+
+Practice 1: The "Seconds-Only" Timer
+
+Task: Create a simplified timer that only accepts "Seconds" as input.
+
+Window Title: "Quick Timer".
+UI:
+Label: "Enter Seconds:".
+Entry Box (Use StringVar).
+Button: "Start".
+Logic:
+Get the value from the Entry box.
+Run a while loop to count down to 0.
+Update the Entry box text every second using .set().
+Use time.sleep(1) and root.update().
+Practice 2: The Egg Timer (Preset Buttons)
+
+Task: Create a timer with preset buttons instead of typing numbers.
+
+Window Title: "Kitchen Timer".
+UI:
+A large Label to show the time left (Start at "00:00").
+Three Buttons: "Soft Boiled (3 min)", "Medium (5 min)", "Hard Boiled (10 min)".
+Logic:
+Each button calls a function that sets the total seconds (e.g., 3 mins = 180 seconds).
+Run the countdown loop.
+Use divmod to format the seconds back into MM:SS for the display label.
+Practice 3: The "Blastoff" Sequence (Average Challenge)
+
+Task: Create a rocket launch countdown with a status update.
+
+Window Title: "Rocket Launch".
+UI:
+Large Timer Label (e.g., "10").
+"Status" Label (e.g., "Preparing...").
+"Launch" Button.
+Logic:
+Start countdown from 10 seconds.
+Condition: If time > 5, Status = "Engine Start".
+Condition: If time <= 5, Status = "Ignition Sequence...".
+Condition: When time hits 0, Status = "BLASTOFF!!" and Timer shows "0".
+Practice 4: The "Exam Alert" Timer (Challenging)
+
+Task: Create a timer that changes color to warn the user when time is running out.
+
+Window Title: "Exam Timer".
+UI:
+Entry boxes for Minutes and Seconds.
+"Start Exam" Button.
+Logic:
+Calculate total seconds and start the loop.
+Disable the Button: As soon as the loop starts, disable the "Start" button so it can't be clicked twice (state=DISABLED).
+Color Logic:
+If time > 10 seconds: Text color is Black.
+If time <= 10 seconds: Text color turns Red to warn the user.
+Finish: When 0 is reached, show "Time's Up" and re-enable the button (state=NORMAL).
+Practice 5: The Interval Trainer (Work & Rest) (Challenging)
+
+Task: Create a timer that runs two timers back-to-back automatically (Work then Rest).
+
+Window Title: "Workout Buddy".
+UI:
+Label: "Current Mode" (Work or Rest).
+Label: "Time Left".
+Button: "Start Workout".
+Logic:
+Phase 1 (Work): Set time to 10 seconds. Loop and countdown. Label says "WORK!". Color = Green.
+Phase 2 (Rest): Immediately after Phase 1 finishes (without clicking anything), set time to 5 seconds. Loop and countdown. Label says "REST...". Color = Blue.
+End: Show "Workout Complete".
+Hint: You can write one while loop for Work, and then immediately write a second while loop for Rest inside the same function.

@@ -1,0 +1,70 @@
+Additional Practice
+
+Practice 1 : Saving & Scrolling (Smart Inventory System-Final Polish)
+
+Goal: Make the data permanent and handle large lists.
+
+Scrollbar:
+The store inventory might get huge! Add a Vertical Scrollbar to the Listbox so users can scroll through hundreds of items.
+File Menu:
+Add a Menu Bar with "File" > "Save to File" and "Open File".
+File Logic:
+Save: Use asksaveasfile to write your entire inventory dictionary to a text file (e.g., "Apple - $10 - Qty: 5").
+Open: Use askopenfile to load a text file and populate the Listbox automatically.
+Final Calculation (Bonus):
+Add a "Calculate Total Stock Value" button that loops through your dictionary and sums up Price * Quantity for all items.
+Practice 2 : Digital Records  (The Library Management System)
+
+Task: File handling and advanced features.
+
+Save/Load:
+Add a Menu Bar: File > Save Catalog / Load Catalog.
+Use asksaveasfile to write the dictionary to a .txt file.
+Filter (Search):
+Add a Search Bar. Allow the librarian to type an Author's Name and update the Listbox to show only books by that author.
+Practice 3 :  Reports & Exports  (The Personal Expense Tracker)
+
+Task: Saving data and scrolling.
+
+Scrollbar: Add a vertical scrollbar to the Listbox (essential for long financial histories).
+Export Report:
+Create a button "Export to CSV".
+Save the file in a format readable by Excel: Name, Cost, Category.
+Budget Alert:
+Add an "Entry" for Monthly Budget.
+If "Total Spent" > "Monthly Budget", turn the Total Label text RED and show a warning message.
+ 
+
+Practice 4 :  Report Cards (The Student Report Card Generator)
+
+Task: Generating printable files.
+
+Generate Report Card:
+When a student is selected and this button is clicked, create a new text file named [StudentName]_Report.txt.
+Write a formatted report inside:
+School Report Card
+
+------------------
+
+Name: John
+
+Math: 90 | Sci: 80 | Eng: 85
+
+Final Grade: B
+
+Menu: Add options to "Clear All Records" or "Help".
+ 
+
+Practice 5 : Financial Records (The Hotel Reservation System)
+
+Task: Saving the day's earnings.
+
+Daily Report:
+Button: "Save Daily Report".
+Loop through all current guests.
+Calculate the Total Potential Revenue (Sum of all active bookings).
+Save this to a file with a timestamp.
+VIP Scroll:
+If the list of guests gets long, ensure the Listbox has a Scrollbar.
+Room Status Color (Challenge):
+If a "Suite" is booked, make the text in the Listbox appear Blue (using advanced listbox config if possible, or just add text "(VIP)" next to the name).

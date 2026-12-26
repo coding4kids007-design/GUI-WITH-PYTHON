@@ -1,0 +1,68 @@
+Additional Practice
+
+Practice 1 : Adding the Brains (Smart Inventory System-Logic)
+
+Goal: Connect the buttons to a Python Dictionary so the app actually functions.
+
+Data Structure: Create a global dictionary inventory = {}.
+Button Functions:
+Add Item:
+Take inputs from the 4 Entry boxes.
+Validation: If "Product Name" is empty, show a messagebox.showerror.
+Logic: Store the data in the dictionary. Key = Product Name, Value = [ID, Price, Stock].
+Insert the Product Name into the Listbox.
+Delete Selected:
+Get the selected item from the Listbox.
+Delete it from the inventory dictionary AND the Listbox.
+Clear Fields: A helper function to empty all Entry boxes.
+Update/Edit (Challenge):
+When an item in the Listbox is selected, clicking "Edit" should fill the Entry boxes with that product's details (ID, Price, Stock) so you can change them.
+ 
+
+Practice 2 : The Librarian Logic  (The Library Management System)
+
+Task: specific functionality using a Dictionary library = {}.
+
+Data Structure: Key = ISBN, Value = [Title, Author, Status].
+Add Book: Stores the book in the dictionary with Status set to "Available".
+Issue Book:
+User selects a book from the list.
+If Status is "Available", change it to "Issued" and update the display color (or text) to show it's gone.
+If already "Issued", show an Error Message: "Book already out!".
+Return Book: Sets the status back to "Available".
+Practice 3 : Calculation Logic  (The Personal Expense Tracker)
+
+Task: Math and Dictionary storage.
+
+Data Structure: expenses = {}. Key = Expense Name, Value = [Cost, Category].
+Add Expense:
+Add item to dictionary and listbox.
+Auto-Calculation: Immediately loop through the dictionary, sum up all the costs, and update the "Total Spent" label.
+Remove Expense:
+Delete selected item.
+Recalculate the Total Spent immediately (subtract the removed cost).
+Practice 4 :  The Grading Logic (The Student Report Card Generator)
+
+Task: Implement math logic and grade thresholds.
+
+Calculate Grade Function:
+Get marks from the 3 boxes.
+Calculate Average: (Math + Sci + Eng) / 3.
+Determine Letter Grade:
+Avg > 90 = A
+Avg > 80 = B
+Avg < 50 = Fail
+Show the result in a Messagebox: "Student [Name] got [Grade]".
+Save Student: Store student[RollNo] = [Name, Avg, Grade] in a dictionary.
+Practice 5 :  Booking Logic (The Hotel Reservation System)
+
+Task: Calculating costs and managing occupancy.
+
+Data Structure: rooms = {}. Key = Room Number (Auto-generated 101, 102...), Value = [Guest, Type, Days].
+Check In:
+Calculate Total Cost = Room Rate * Days.
+Assign a Room Number (e.g., maintain a counter room_num = 101 and increment it).
+Store in Dictionary.
+Check Out:
+Remove the guest from the dictionary and listbox.
+Show a "Goodbye" message.

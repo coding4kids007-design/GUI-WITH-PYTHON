@@ -1,0 +1,70 @@
+Additional Practice
+
+Practice 1: The Text Mirror
+
+Task: Create a program that "mirrors" what the user types.
+
+Create a window titled "Mirror App".
+Add an Entry box at the top.
+Add a Button labeled "Copy Text" below it.
+Add an empty Label at the bottom.
+Functionality: When the user clicks the button, get the text from the Entry box and display it on the Label.
+Hint: Use var = entry.get() and label.config(text=var).
+
+
+ 
+
+Practice 2: The "Clear" Button
+
+Task: Practice using the .delete() function to clear user input.
+
+Create a window titled "Data Entry".
+Create two labels and two entry boxes for "First Name" and "Last Name". Use .grid() to position them nicely (Row 0 and Row 1).
+Create a "Submit" button (does nothing for now) and a "Clear" button.
+Functionality: When the "Clear" button is clicked, remove all text from both entry boxes.
+Hint: Use entry_name.delete(0, END).
+
+
+ 
+
+Practice 3: Contact Form Grid
+
+Task: Practice the grid() layout manager to create a neat table-like form.
+
+Create a window titled "Contact Form".
+Use the .grid(row=x, column=y) method to arrange the following widgets:
+Row 0: Label "Name" (Col 0), Entry Box (Col 1).
+Row 1: Label "Email" (Col 0), Entry Box (Col 1).
+Row 2: Label "Phone" (Col 0), Entry Box (Col 1).
+Row 3: A "Save" Button spanning two columns (use columnspan=2).
+
+
+
+
+
+
+Practice 4: Simple Adder (Logic Practice)
+
+Task: Create a mini-calculator that adds two numbers.
+
+Title the window "Mini Adder".
+Create two Entry boxes.
+Create a Button labeled "Add".
+Create a Label to show the result.
+Functionality: When the button is clicked:
+Get the values from both entry boxes.
+Convert them to integers (e.g., int(value)).
+Add them together and update the result label.
+
+
+Practice 5: Specific Month Calendar (Challenge)
+
+Task: Extend the classwork example to show a specific month instead of the whole year.
+
+Import the calendar module.
+Create a window with two Entry boxes: one for Year (e.g., 2024) and one for Month Number (e.g., 5).
+Add a "Show Month" button.
+Functionality:
+When clicked, fetch the year and month as integers.
+Use calendar.month(year, month) to get the text for that specific month.
+Display the result in a Label (use a font like "Consolas" or "Courier" to keep the alignment correct).

@@ -1,0 +1,67 @@
+Create a library management system using buttons, labels, entry boxes, spinbox, listbox, scrollbar and progress bar. All widgets covered so far should be present.
+
+Additional Practice:
+
+Practice 1: The Greeter
+
+Task: Create a simple "Welcome" button.
+
+Create a window titled "Greeter".
+Add a Button that says "Click for a Message".
+Functionality: When the button is clicked, a Message Box (showinfo) should pop up saying "Welcome to Python Tkinter!".
+
+
+Practice 2: Safe Delete (Yes/No Confirmation)
+
+Task: Create a "Delete File" simulation that asks for confirmation first.
+
+Create a window titled "File Manager".
+Add a Button labeled "Delete File" with red text.
+Functionality:
+When clicked, use askyesno to ask: "Are you sure you want to delete this file?".
+If the user clicks Yes, show a Warning box: "File Deleted Permanently!".
+If the user clicks No, show an Info box: "Delete Cancelled".
+
+
+
+
+Practice 3: The Simple Quiz
+
+Task: Create a one-question quiz using buttons and message boxes.
+
+Title the window "Python Quiz".
+Add a Label: "Which keyword is used to define a function in Python?".
+Add two Buttons: "def" and "function".
+Functionality:
+If the user clicks "def", show an Info box saying "Correct Answer!".
+If the user clicks "function", show an Error box saying "Wrong! Try again.".
+
+
+Practice 4: Text File Opener (File Dialog)
+
+Task: Use the File Dialog to select a file (from the third image in your classwork).
+
+Title the window "File Opener".
+Add a Label "Selected File Content:".
+Add a Button "Open Text File".
+Functionality:
+When clicked, open the file explorer using askopenfile (restrict it to .txt or .py files if possible).
+Once a file is picked, print the file's name or content into the console (or just show a message box saying "File Opened Successfully").
+
+
+Practice 5: Login System with Validation (Challenge)
+
+Task: Create a login form that checks if the user actually typed something.
+
+Title the window "Secure Login".
+Add two labels and entry boxes for Username and Password.
+Add a "Login" button.
+Functionality:
+When "Login" is clicked, check if the Entry boxes are empty.
+If empty: Show a showerror box saying "Fields cannot be empty!".
+If filled: Show a showinfo box saying "Login Successful!".
+Hint: Use if entry.get() == "": to check for empty fields.
+
+
+
+

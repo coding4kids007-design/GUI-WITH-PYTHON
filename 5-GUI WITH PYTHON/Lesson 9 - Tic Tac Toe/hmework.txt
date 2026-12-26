@@ -1,0 +1,71 @@
+Additional Practice
+
+Practice 1: 4x4 Grid (The "Big Board")
+
+Task: Create a larger board dynamically. Tic-Tac-Toe usually is 3x3, but "Connect 4" logic needs bigger grids.
+
+Window Title: "4x4 Grid".
+Logic:
+Use a Nested Loop to generate a 4x4 grid of buttons (16 buttons total).
+Store these buttons in a 2D List (a list inside a list) so you can access them later like board[row][col].
+Challenge: Make the buttons alternate colors (White, LightGray) like a chessboard.
+
+
+Practice  2: The "Random" Bot (Player vs Computer)
+
+Task: Implement a single-player mode where the computer plays back immediately.
+
+Window Title: "Man vs Machine".
+UI: A 3x3 Grid.
+Logic:
+Player Move: When you click a button, mark it "X" and disable it.
+Computer Move: Immediately after the player clicks:
+The computer must find a list of all remaining empty buttons.
+Use random.choice() to pick one random empty button.
+Mark it "O" and disable it.
+
+
+Practice  3: The "Game Lock" (Average Challenge)
+
+Task: When a player wins, the game should "freeze" so no one can make more moves.
+
+Window Title: "Safety Lock".
+UI: A 3x3 Grid of buttons.
+Logic:
+Create a function called disable_all_buttons().
+This function should loop through all 9 buttons and set their state to DISABLED.
+Trigger: Call this function immediately when a winner is detected.
+Why? This prevents a player from clicking empty spots after the game has already ended.
+
+
+Practice  4: The Scoreboard (Challenging)
+
+Task: Keep track of how many times "X" and "O" have won across multiple rounds.
+
+Window Title: "Tournament Mode".
+UI:
+Top Label: "Score - X: 0 | O: 0".
+The 3x3 Game Board.
+A "Next Round" button (clears board but keeps score).
+Logic:
+Create global variables x_score and o_score.
+When X wins: increment x_score and update the label.
+When O wins: increment o_score and update the label.
+The "Next Round" button should reset the buttons but not the score variables.
+
+Practice  5: The "Smart" Blocker (AI Logic)
+
+Task: Create a computer opponent that knows how to block you if you are about to win.
+
+Window Title: "Defense Bot".
+Scenario: Focus on just one row for this exercise to understand the logic.
+UI: A single row of 3 buttons.
+Logic:
+ 
+
+Player Move: Player clicks a button (marks "X").
+Computer Logic:
+Check if Button 1 and Button 2 are both "X". If yes, Computer MUST take Button 3.
+Check if Button 2 and Button 3 are both "X". If yes, Computer MUST take Button 1.
+Check if Button 1 and Button 3 are both "X". If yes, Computer MUST take Button 2.
+If no block is needed, the computer can play randomly.

@@ -1,0 +1,72 @@
+Additional Practice
+
+Practice 1: The Playlist Selector (Selection Logic)
+
+Task: Create a simple music player interface.
+
+Window Title: "Music Player".
+UI Elements:
+A Listbox containing 5 song names (e.g., "Song A", "Song B", etc.).
+A Button labeled "Play".
+A Label labeled "Now Playing: ...".
+Logic:
+When the user selects a song and clicks "Play", the Label should update to show the name of the selected song.
+Hint: Use listbox.get(ANCHOR) or listbox.get(listbox.curselection()).
+Practice 2: The Guest List (Add & Delete)
+
+Task: Create a tool to manage a party guest list.
+
+Window Title: "Party Planner".
+UI Elements:
+An Entry box to type a name.
+A Button "Add Guest".
+A Listbox to show the names.
+A Button "Remove Selected" (deletes the highlighted name).
+Logic:
+"Add" inserts the Entry text into the Listbox.
+"Remove" deletes the currently selected item.
+Practice 3: The Log Reader (Average Challenge)
+
+Task: Create an app that can open a text file and display its content in a scrollable list.
+
+Window Title: "Log Viewer".
+UI Elements:
+A Button "Open Log File".
+A Listbox with a Vertical Scrollbar attached to it.
+Logic:
+When "Open" is clicked, use askopenfile to let the user pick a text file.
+Read the lines of the file and insert them into the Listbox.
+Ensure the scrollbar allows you to see all lines if the file is long.
+Practice 4: The Line Editor (Challenging)
+
+Task: create an app where you can edit an item inside the listbox.
+
+Window Title: "List Editor".
+UI Elements:
+Listbox (Populate it with "Item 1", "Item 2", "Item 3" by default).
+Entry Box (Empty at start).
+Button "Update Item".
+Logic:
+Step 1: When the user clicks an item in the Listbox, that text should appear in the Entry box (Optional: you can use a "Load" button if clicking is too hard).
+Step 2: The user changes the text in the Entry box.
+Step 3: When they click "Update Item", the selected line in the Listbox is replaced by the new text from the Entry box.
+Hint: You will need listbox.delete() and listbox.insert() at the specific index.
+Practice 5: The "Numbered" Saver (Challenging)
+
+Task: Create an app that saves your list to a file, but adds formatting automatically.
+
+Window Title: "Report Generator".
+UI Elements:
+Listbox (Add 5 dummy items like "Apples", "Bananas", etc.).
+Button "Save Report".
+Logic:
+When "Save Report" is clicked, open the asksaveasfile dialog.
+Loop through the items in the Listbox.
+Write them to the file, but add a number before each one.
+Example File Output:
+1. Apples
+2. Bananas
+3. Oranges
+
+Homework - Colour changing WindowAssignment
+Make a app, where the Listbox is populated with various colours. The user can select one of them and depending upon the colour selected the background of the window should change. You should be able to add more colours or remove from the list.

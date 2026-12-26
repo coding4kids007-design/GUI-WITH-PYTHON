@@ -1,0 +1,43 @@
+Lesson Code - JL3613
+
+Lesson Plan - 
+
+A dictionary can be maintained for the jumbled word and the corresponding unjumbled word.
+
+- It can be either hardcoded in the file , or read from a file (the second option will be better - ask the student why?)
+
+- To start with a random jumbled word is selected and displayed to the user.
+
+- A entry box is provided for the user to type in the unjumbled word.
+
+- A check button needs to be clicked , in order to find out the result.
+
+- is correct the score gets incremented by 1, else decremented . Also the label gets changed by a the new random jumbled word.
+
+- in order to make sure that the same jumbled word is not asked , we can use the following approach - 
+
+questions=list(riddles.keys())
+
+#shuffle list
+
+random.shuffle(questions) and then use this shuffled list of questions and iterate over it
+
+- in order to populate the dictionary with the data in file use:
+
+#read everything from file
+
+with open("riddles.txt","r") as f:
+
+    questions=f.readlines()
+
+    #get each question from the list
+
+    #split on the basis of : as q and a
+
+    for question in questions:
+
+        q,a=question.strip().split(':')
+
+        riddles[q]=a
+
+ 
